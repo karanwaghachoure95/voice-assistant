@@ -1,6 +1,8 @@
-pyttsx3
-speechrecognition
-pyaudio
-wikipedia
-pywhatkit
+streamlit
 openai
+python-dotenv
+requests
+wikipedia
+gtts
+pandas
+langchain
